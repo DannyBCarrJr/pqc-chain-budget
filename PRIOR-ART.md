@@ -209,16 +209,21 @@ All of these publish PQ size arithmetic on a modeled chain, none on a corpus:
   "5*2420 + 2*1312 = 14,724 bytes of signatures and public keys", a synthetic
   typical chain.
 - **Merkle Tree Certificates. Citation corrected and re-verified 2026-08-12
-  against both draft texts, fetched from ietf.org and grepped.** Primary citation
-  is now the working group document, `draft-ietf-plants-merkle-tree-certs-05`,
-  **Section 1, Introduction**, which the PLANTS WG adopted; the individual
-  `draft-davidben-tls-merkle-tree-certs-10` carries the identical sentence.
-  Verbatim:
+  against both draft texts, fetched from ietf.org and grepped; re-verified again
+  2026-12-04 against `-09`.** Primary citation is the working group document,
+  `draft-ietf-plants-merkle-tree-certs-09` (2026-12-02), **Section 1,
+  Introduction**. Verbatim from `-09`:
 
-  > Even with a directly-trusted intermediate (Section 7.5 of
+  > Even with a directly-trusted intermediate (Section 9.5 of
   > [I-D.ietf-tls-trust-anchor-ids]), two SCTs and a leaf certificate signature
-  > adds 7,260 bytes of authentication overhead with ML-DSA-44 and 9,927 bytes
+  > add 7,260 bytes of authentication overhead with ML-DSA-44 and 9,927 bytes
   > with ML-DSA-65.
+
+  The numbers are unchanged since `-05`, which the 2026-08-12 entry quoted.
+  Between `-05` and `-09` the sentence changed in two places only: the
+  cross-reference moved from Section 7.5 to Section 9.5 of the trust anchor IDs
+  draft, and "adds" became "add". The individual
+  `draft-davidben-tls-merkle-tree-certs-10` carries the `-05` wording.
 
   Three corrections to what this entry said before, each of which would have been
   a reviewer's free hit:
@@ -442,11 +447,11 @@ All of these publish PQ size arithmetic on a modeled chain, none on a corpus:
     active`, `resolved` is empty, and `docs` is an empty list. Due 2026-07-31, so
     it is 12 days overdue as of this entry. Nothing to assess yet.
   - The **standards work is ahead of it.** `draft-ietf-plants-merkle-tree-certs`
-    is WG-adopted and at **revision 05** (2026-07-06); the individual
-    `draft-davidben-tls-merkle-tree-certs` sits at revision 10. The
-    already-assessed size figures in the PREEMPTED section come from the
-    individual draft, so re-read the WG draft at its current revision before
-    publication; the numbers may have moved.
+    is WG-adopted and was at **revision 05** (2026-07-06) when this entry was
+    written; the individual `draft-davidben-tls-merkle-tree-certs` sits at
+    revision 10. The already-assessed size figures in the PREEMPTED section come
+    from the individual draft. Re-read at `-09` (2026-12-02) on 2026-12-04: the
+    7,260 and 9,927 byte figures are unchanged (see the MTC entry above).
 
   Re-check the architecture milestone once more before Phase 6. A taxonomy and
   use-cases document that arrives carrying a measured chain corpus would change
